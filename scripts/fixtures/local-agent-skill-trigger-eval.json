@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "prompt": "build me this feature end to end and handle the whole implementation automatically",
+      "expected": "autopilot"
+    },
+    {
+      "prompt": "fix the broken typecheck with the smallest safe patch",
+      "expected": "build-fix"
+    },
+    {
+      "prompt": "plan this feature before we start coding",
+      "expected": "plan"
+    },
+    {
+      "prompt": "launch a tmux team with shared task state and coordinated workers",
+      "expected": "team"
+    },
+    {
+      "prompt": "configure telegram bot notifications for omx via natural language",
+      "expected": "configure-telegram"
+    },
+    {
+      "prompt": "do a thorough code review on this implementation",
+      "expected": "code-review"
+    },
+    {
+      "prompt": "search the codebase deeply for where this retry logic lives",
+      "expected": "deepsearch"
+    },
+    {
+      "prompt": "help me rebase this branch and make clean atomic commits",
+      "expected": "git-master"
+    },
+    {
+      "prompt": "review this React UI and improve the UX quality",
+      "expected": "frontend-ui-ux"
+    },
+    {
+      "prompt": "save this into notepad so it survives compaction",
+      "expected": "note"
+    },
+    {
+      "prompt": "set up an isolated dev environment with a git worktree and tmux session",
+      "expected": "project-session-manager",
+      "acceptable": ["project-session-manager", "psm"]
+    },
+    {
+      "prompt": "run a comprehensive security review on this auth code",
+      "expected": "security-review"
+    },
+    {
+      "prompt": "research this market using coordinated scientist agents",
+      "expected": "research"
+    },
+    {
+      "prompt": "keep going until this task is truly done and verified",
+      "expected": "ralph"
+    },
+    {
+      "prompt": "plan this project carefully and then challenge the plan before coding",
+      "expected": "plan",
+      "acceptable": ["plan", "code-review"]
+    },
+    {
+      "prompt": "set up a git worktree dev session manager for this project",
+      "expected": "project-session-manager",
+      "acceptable": ["project-session-manager", "psm"]
+    },
+    {
+      "prompt": "review this frontend for UX issues and React implementation quality",
+      "expected": "frontend-ui-ux",
+      "acceptable": ["frontend-ui-ux", "code-review"]
+    },
+    {
+      "prompt": "do not stop until this feature ships, but first build a full execution pipeline",
+      "expected": "ralph",
+      "acceptable": ["ralph", "autopilot", "pipeline"]
+    },
+    {
+      "prompt": "이 기능 끝까지 자동으로 만들어줘",
+      "expected": "autopilot",
+      "acceptable": ["autopilot", "ralph"]
+    },
+    {
+      "prompt": "타입체크 에러 최소 수정으로 잡아",
+      "expected": "build-fix"
+    },
+    {
+      "prompt": "구현 전에 먼저 플랜부터 세워줘",
+      "expected": "plan"
+    },
+    {
+      "prompt": "tmux 기반으로 팀 돌려서 병렬 처리해",
+      "expected": "team"
+    },
+    {
+      "prompt": "텔레그램 알림 설정 좀 붙여줘",
+      "expected": "configure-telegram"
+    },
+    {
+      "prompt": "코드베이스 깊게 뒤져서 retry 로직 어디 있는지 찾아",
+      "expected": "deepsearch"
+    },
+    {
+      "prompt": "git 히스토리 깔끔하게 정리하고 atomic commit으로 맞춰줘",
+      "expected": "git-master"
+    },
+    {
+      "prompt": "React 화면 UX 좀 봐주고 손볼 포인트 잡아줘",
+      "expected": "frontend-ui-ux"
+    },
+    {
+      "prompt": "이건 진짜 끝날 때까지 멈추지 말고 해",
+      "expected": "ralph",
+      "acceptable": ["ralph", "autopilot"]
+    },
+    {
+      "prompt": "/go 이 기능 전체 자동으로 완성해줘",
+      "expected": "autopilot",
+      "acceptable": ["autopilot", "ralph"]
+    },
+    {
+      "prompt": "/b go 코드베이스 깊게 뒤져서 광고 로직 어디 있는지 찾아",
+      "expected": "deepsearch"
+    },
+    {
+      "prompt": "/m go 텔레그램 알림 설정부터 붙여",
+      "expected": "configure-telegram"
+    },
+    {
+      "prompt": "/go tmux 팀으로 병렬 처리해",
+      "expected": "team"
+    },
+    {
+      "prompt": "/go 플랜 먼저 세우고 그 다음 진행하자",
+      "expected": "plan"
+    }
+  ]
+}

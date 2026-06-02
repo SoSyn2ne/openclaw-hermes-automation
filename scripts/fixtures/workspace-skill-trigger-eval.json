@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "prompt": "organize these projects into a main orchestrator and separate workrooms",
+      "expected": "project-orchestrator"
+    },
+    {
+      "prompt": "we have too many project lanes mixed together, design a cleaner workroom structure",
+      "expected": "project-orchestrator"
+    },
+    {
+      "prompt": "browse this website, click the signup button, and take a screenshot",
+      "expected": "browser"
+    },
+    {
+      "prompt": "extract data from this web page with the browser automation tool",
+      "expected": "browser"
+    },
+    {
+      "prompt": "audit this workspace skill tree and make sure the OpenClaw Hermes OMX bridge still makes sense",
+      "expected": "workspace-skillify"
+    },
+    {
+      "prompt": "add a workspace skill and wire it into the resolver and bridge docs",
+      "expected": "workspace-skillify"
+    },
+    {
+      "prompt": "reorganize this messy multi-project workspace and clarify which room owns what",
+      "expected": "project-orchestrator",
+      "acceptable": ["project-orchestrator", "workspace-skillify"]
+    },
+    {
+      "prompt": "clean up the workspace skill routing and make the bridge docs consistent",
+      "expected": "workspace-skillify",
+      "acceptable": ["workspace-skillify", "project-orchestrator"]
+    },
+    {
+      "prompt": "use browser automation to inspect this site and extract a few fields",
+      "expected": "browser"
+    },
+    {
+      "prompt": "프로젝트가 너무 섞였어 작업방 구조 다시 잡자",
+      "expected": "project-orchestrator",
+      "acceptable": ["project-orchestrator", "workspace-skillify"]
+    },
+    {
+      "prompt": "브라우저로 이 사이트 들어가서 버튼 누르고 스샷 찍어",
+      "expected": "browser"
+    },
+    {
+      "prompt": "워크스페이스 스킬 라우팅 점검하고 브리지 문서까지 맞춰줘",
+      "expected": "workspace-skillify",
+      "acceptable": ["workspace-skillify", "project-orchestrator"]
+    },
+    {
+      "prompt": "웹페이지에서 필요한 값 몇 개만 추출해와",
+      "expected": "browser"
+    },
+    {
+      "prompt": "메인 오케스트레이터랑 프로젝트 작업방 역할 분리 다시 설계해줘",
+      "expected": "project-orchestrator"
+    },
+    {
+      "prompt": "/hq go 프로젝트 라인 정리 좀 해보자 누가 뭘 맡는지 다시 나눠",
+      "expected": "project-orchestrator",
+      "acceptable": ["project-orchestrator", "workspace-skillify"]
+    },
+    {
+      "prompt": "/pf go 브라우저로 레퍼런스 사이트 들어가서 흐름 좀 확인해",
+      "expected": "browser"
+    },
+    {
+      "prompt": "/go 워크스페이스 스킬 브리지 점검하고 resolver까지 맞춰",
+      "expected": "workspace-skillify",
+      "acceptable": ["workspace-skillify", "project-orchestrator"]
+    }
+  ]
+}

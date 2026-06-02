@@ -1,0 +1,33 @@
+# Dependencies / build outputs
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+
+# Local/private state
+secrets/
+memory/
+state/
+.openclaw/
+.clawhub/
+.openclaw-qc/
+.omx/
+.tmp/
+.trash/
+_archive/
+*.log
+.env
+.env.*
+!.env.example
+
+# Nested project repos / scratch / references
+repos/
+refs/
+_refs/
+scratch/
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
